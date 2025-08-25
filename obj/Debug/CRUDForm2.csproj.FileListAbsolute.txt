@@ -1,0 +1,15 @@
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\bin\Debug\CRUDForm2.exe.config
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\bin\Debug\CRUDForm2.exe
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\bin\Debug\CRUDForm2.pdb
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.csproj.AssemblyReference.cache
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.Form1.resources
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.Properties.Resources.resources
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.csproj.GenerateResource.cache
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.csproj.CoreCompileInputs.cache
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.exe
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.pdb
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.exe.config
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\bin\Debug\CRUDForm2.exe.manifest
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\bin\Debug\CRUDForm2.application
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.exe.manifest
+C:\Users\123\Desktop\My Learning\C#\CRUDForm2\obj\Debug\CRUDForm2.application
